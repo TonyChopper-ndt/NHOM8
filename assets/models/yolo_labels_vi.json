@@ -1,0 +1,19 @@
+{
+  "version": "1.0-C1",
+  "modelFile": "assets/models/yolo_hairstyle_fp16.tflite",
+  "defaultThreshold": 0.55,
+  "modelStatus": "PRETRAINED_COCO_PLACEHOLDER_PENDING_POC2_FINETUNE",
+  "modelSource": "https://huggingface.co/krzysztof-witkowski/yolov8-demo-models/resolve/main/tflite/yolov8n.tflite",
+  "modelTensorInfo": "TFL3, FLOAT32 [1,512,512,3] -> [1,84,5376] (3,408,272 bytes, YOLOv8n COCO-80 detection; chua fine-tune 9 lop kieu toc VN)",
+  "labels": [
+    { "index": 0, "key": "undercut", "viName": "Undercut", "isUnknownClass": false },
+    { "index": 1, "key": "layer_nam", "viName": "Layer nam", "isUnknownClass": false },
+    { "index": 2, "key": "side_part", "viName": "Side Part (Rẽ ngôi)", "isUnknownClass": false },
+    { "index": 3, "key": "mohican", "viName": "Mohican", "isUnknownClass": false },
+    { "index": 4, "key": "mullet", "viName": "Mullet", "isUnknownClass": false },
+    { "index": 5, "key": "bob_nu", "viName": "Tóc Bob ngắn", "isUnknownClass": false },
+    { "index": 6, "key": "layer_nu", "viName": "Tóc Layer nữ", "isUnknownClass": false },
+    { "index": 7, "key": "toc_xoan_song", "viName": "Tóc xoăn sóng", "isUnknownClass": false },
+    { "index": 8, "key": "other_unknown", "viName": "Chưa xác định", "isUnknownClass": true }
+  ]
+}
